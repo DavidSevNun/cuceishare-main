@@ -1,0 +1,22 @@
+# común
+.DS_Store
+Thumbs.db
+*.log
+logs/
+.env
+.env.*
+coverage/
+
+# Node
+node_modules/
+dist/
+build/
+.cache/
+
+# Frontend CRA
+cuceishare-frontend/node_modules/
+cuceishare-frontend/build/
+
+# Backend
+uploads/          # 🟣 tus archivos subidos NO deben ir al repo
+*.sqlite          # si usas sqlite local
